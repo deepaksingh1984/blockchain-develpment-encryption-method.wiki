@@ -2,7 +2,8 @@ Welcome to the Blockchain Develpment Encryption Method wiki!
 
 
 Initializing the class and functions
-`class CryptoGen{ 
+```Php
+class CryptoGen{ 
 public static function genKey(){
 		$res = openssl_pkey_new([
 			"private_key_bits" => 2048,
@@ -11,4 +12,4 @@ public static function genKey(){
 openssl_pkey_export($res,$privatekey);
 		return [$privatekey, openssl_pkey_get_details($res)['key']];
 	}
-`
+```
