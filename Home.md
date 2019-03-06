@@ -44,6 +44,7 @@ You can validate you encrypted data before decrytion return bool(true) / bool(fa
 ```
 
 In action
+
 ```Php
 [$privateKey, $publickey] = CryptoGen::genKey();
 
