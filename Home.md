@@ -2,7 +2,7 @@ Welcome to the Blockchain Develpment Encryption Method wiki!
 
 
 Initializing the class and functions
-class CryptoGen{ 
+`class CryptoGen{ 
 Generating Private and Public Key Pairs
 	public static function genKey(){
 		$res = openssl_pkey_new([
@@ -42,3 +42,4 @@ echo $encrypted_message."<br/>";
 echo CryptoGen::getDecrypt($encrypted_message, $publickey)."<br/>";
 
 var_dump(CryptoGen::isValid($message,$encrypted_message,$publickey));
+`
